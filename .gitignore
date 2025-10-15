@@ -1,0 +1,29 @@
+﻿# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+ios/Flutter/Flutter.podspec
+lib/generated_plugin_registrant.dart
+
+# Android/Gradle
+**/local.properties
+**/.gradle/
+**/captures/
+**/gradle-wrapper.jar
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Misc
+*.lock
+.DS_Store
